@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slurm Cluster Continuation"
+  short_description: "Continue local runs on SSH-accessible Slurm clusters."
+  default_prompt: "Continue this local run on a Slurm cluster by syncing code, preparing the environment, and submitting a job (GPU or CPU as requested)."
